@@ -1,0 +1,10 @@
+{
+  "min_salary": 0,
+  "bonus_per_year": 200,
+  "perf_weights": {
+    "low": 0,
+    "med": 1,
+    "high": 2
+  },
+  "report_file": "company_report.json"
+}
